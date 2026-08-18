@@ -1,0 +1,2 @@
+# Deepseek_chrome_MCP_install_skill
+一个用于 给Deepseek安装能够用电脑上chrome内核浏览器登录状态访问页面的MCP 在安装过程中规避一些麻烦的skill
